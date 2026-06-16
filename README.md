@@ -111,5 +111,5 @@
 * 🐙 GitHub: [github.com/MinhTuNguyen02](https://github.com/MinhTuNguyen02)
 
 <p align="center">
-  <img src="https://komarev.com/normal-badge/?username=MinhTuNguyen02&color=blue" alt="Profile Views" />
+  <b>⭐ Always learning new technologies and building impactful projects. ⭐</b>
 </p>
